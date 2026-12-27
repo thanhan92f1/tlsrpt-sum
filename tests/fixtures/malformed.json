@@ -1,0 +1,50 @@
+{
+  "organization-name": "Sloppy Reporter",
+  "date-range": {
+    "start-datetime": "2026-11-03 00:00:00",
+    "end-datetime": "yesterday"
+  },
+  "report-id": "sloppy-1",
+  "policies": [
+    {
+      "policy": {
+        "policy-type": "STS",
+        "policy-domain": "Example.COM.",
+        "mx-host": ["mx1.example.com", 42]
+      },
+      "summary": {
+        "total-successful-session-count": "15",
+        "total-failure-session-count": -3
+      },
+      "failure-details": [
+        {
+          "result-type": "certificate-host-mismatch",
+          "receiving-ip": "not-an-ip",
+          "failed-session-count": 4
+        },
+        {
+          "result-type": "validation-failure"
+        },
+        "oops",
+        {
+          "result-type": "made-up-failure",
+          "failed-session-count": 1.0
+        }
+      ]
+    },
+    {
+      "summary": {
+        "total-successful-session-count": 1,
+        "total-failure-session-count": 0
+      }
+    },
+    {
+      "policy": {
+        "policy-type": "carrier-pigeon",
+        "policy-string": "single string",
+        "policy-domain": "example.net"
+      },
+      "summary": []
+    }
+  ]
+}

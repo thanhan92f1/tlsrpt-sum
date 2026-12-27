@@ -1,0 +1,36 @@
+From: noreply-smtp-tls-reporting@provider-a.example
+To: tlsrpt@example.com
+Subject: Report Domain: example.com Submitter: provider-a.example Report-ID:
+ <2026-11-01T00:00:00Z_example.com>
+Date: Mon, 02 Nov 2026 03:12:45 +0000
+Message-ID: <tlsrpt-a-0001@provider-a.example>
+TLS-Report-Domain: example.com
+TLS-Report-Submitter: provider-a.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b0undary-a-0001"
+
+--b0undary-a-0001
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This is an aggregate TLS report from provider-a.example.
+
+--b0undary-a-0001
+Content-Type: application/tlsrpt+gzip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment;
+ filename="provider-a.example!example.com!1793491200!1793577599!001.json.gz"
+MIME-Version: 1.0
+
+H4sIAAAAAAACA5VUS4/aMBC+76+wcsbBDrDdzam9t1IlOG2FVm48gKU4tmwHsUX8946TQEmyICol
+iuP55vHN6/hESGLcVlTqjwjKVLQSGpKcJD+EKslPZ/ZKgiPfkklEShGAOlFtI+SIN3jng3CBRklQ
+rWrGsmfKOWV8xVjePG+NPqKhkrew2SxfvOLzliD01PgrTBVEEaiqNiaivQ6WhtJTB9a4oKrtV9uF
+SEUKB6FtCW2oLYIqeSui9w6eFka3KtaUqlDgUeNXE23L8Cz5uHC+uqPhwzZEfPAdx2upDw6DvBjs
+hHtwHnOdk+VquedXaijTRkJOAAm7AgaiQ070gafDwAeA7A5AHN7FFu0/s/kLY8lFth6HLo0WqorU
+PjeH3ujO+BDJJaOworgfyLrTPJ1NJL7WWrhBWoMJoqS+LgrwflPjEb+xMQtTV9EZzxibDPEb7Nba
+wQg8YyOvZ6iEgCffq83xOlkOfF2GS4ELwIbbqCKOABysciD7yfXY21hsqoOgykYV/vqSLnjKGcO3
+D3ZQgNo38DaN57kbpC29pdZ6yNgsReN8lmaLPjLSBDlKSMYuoNPkId7NfMeZq0zAutg4Vv9HnT9M
+/U5v32E+f4g5Zz2UkFLFhYfNE7eL0836i5Z3IVifT6fjzTLFNDgbpjso7dhnbCoHwjc+ZcNonnEy
+T7+kjKy+LwkmkIg9IsVv3FL/6tCd2gGJf+un09Nftz2AwJoFAAA=
+
+--b0undary-a-0001--

@@ -1,0 +1,95 @@
+From noreply-smtp-tls-reporting@provider-a.example Mon Nov  2 03:12:45 2026
+From: noreply-smtp-tls-reporting@provider-a.example
+To: tlsrpt@example.com
+Subject: Report Domain: example.com Submitter: provider-a.example Report-ID:
+ <2026-11-01T00:00:00Z_example.com>
+Date: Mon, 02 Nov 2026 03:12:45 +0000
+Message-ID: <tlsrpt-a-0001@provider-a.example>
+TLS-Report-Domain: example.com
+TLS-Report-Submitter: provider-a.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b0undary-a-0001"
+
+--b0undary-a-0001
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This is an aggregate TLS report from provider-a.example.
+
+--b0undary-a-0001
+Content-Type: application/tlsrpt+gzip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment;
+ filename="provider-a.example!example.com!1793491200!1793577599!001.json.gz"
+MIME-Version: 1.0
+
+H4sIAAAAAAACA5VUS4/aMBC+76+wcsbBDrDdzam9t1IlOG2FVm48gKU4tmwHsUX8946TQEmyICol
+iuP55vHN6/hESGLcVlTqjwjKVLQSGpKcJD+EKslPZ/ZKgiPfkklEShGAOlFtI+SIN3jng3CBRklQ
+rWrGsmfKOWV8xVjePG+NPqKhkrew2SxfvOLzliD01PgrTBVEEaiqNiaivQ6WhtJTB9a4oKrtV9uF
+SEUKB6FtCW2oLYIqeSui9w6eFka3KtaUqlDgUeNXE23L8Cz5uHC+uqPhwzZEfPAdx2upDw6DvBjs
+hHtwHnOdk+VquedXaijTRkJOAAm7AgaiQ070gafDwAeA7A5AHN7FFu0/s/kLY8lFth6HLo0WqorU
+PjeH3ujO+BDJJaOworgfyLrTPJ1NJL7WWrhBWoMJoqS+LgrwflPjEb+xMQtTV9EZzxibDPEb7Nba
+wQg8YyOvZ6iEgCffq83xOlkOfF2GS4ELwIbbqCKOABysciD7yfXY21hsqoOgykYV/vqSLnjKGcO3
+D3ZQgNo38DaN57kbpC29pdZ6yNgsReN8lmaLPjLSBDlKSMYuoNPkId7NfMeZq0zAutg4Vv9HnT9M
+/U5v32E+f4g5Zz2UkFLFhYfNE7eL0836i5Z3IVifT6fjzTLFNDgbpjso7dhnbCoHwjc+ZcNonnEy
+T7+kjKy+LwkmkIg9IsVv3FL/6tCd2gGJf+un09Nftz2AwJoFAAA=
+
+--b0undary-a-0001--
+
+From noreply-smtp-tls-reporting@relay-b.example Tue Nov  3 06:00:01 2026
+From: noreply-smtp-tls-reporting@relay-b.example
+To: tlsrpt@example.com
+Subject: Report Domain: example.com Submitter: relay-b.example Report-ID:
+ <b-7f3a9c2e-0001>
+Date: Tue, 03 Nov 2026 06:00:01 +0000
+Message-ID: <tlsrpt-b-0001@relay-b.example>
+TLS-Report-Domain: example.com
+TLS-Report-Submitter: relay-b.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b0undary-b-0001"
+
+--b0undary-b-0001
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This is an aggregate TLS report from relay-b.example.
+
+--b0undary-b-0001
+Content-Type: application/tlsrpt+json
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment;
+ filename*0*=us-ascii''relay-b.example%21example.com%211793577600%21179366400;
+ filename*1*=0%21b-7f3a9c2e-0001.json
+MIME-Version: 1.0
+
+ewogICJvcmdhbml6YXRpb24tbmFtZSI6ICJSZWxheSBCIiwKICAiZGF0ZS1yYW5nZSI6IHsKICAg
+ICJzdGFydC1kYXRldGltZSI6ICIyMDI2LTExLTAyVDAwOjAwOjAwLjAwMCswMDowMCIsCiAgICAi
+ZW5kLWRhdGV0aW1lIjogIjIwMjYtMTEtMDNUMDA6MDA6MDAuMDAwKzAwOjAwIgogIH0sCiAgImNv
+bnRhY3QtaW5mbyI6ICJtYWlsdG86dGxzcnB0QHJlbGF5LWIuZXhhbXBsZSIsCiAgInJlcG9ydC1p
+ZCI6ICJiLTdmM2E5YzJlLTAwMDEiLAogICJwb2xpY2llcyI6IFsKICAgIHsKICAgICAgInBvbGlj
+eSI6IHsKICAgICAgICAicG9saWN5LXR5cGUiOiAic3RzIiwKICAgICAgICAicG9saWN5LXN0cmlu
+ZyI6IFsidmVyc2lvbjogU1RTdjEiLCAibW9kZTogZW5mb3JjZSIsICJteDogbXgxLmV4YW1wbGUu
+Y29tIiwgIm14OiBteDIuZXhhbXBsZS5jb20iLCAibWF4X2FnZTogNjA0ODAwIl0sCiAgICAgICAg
+InBvbGljeS1kb21haW4iOiAiZXhhbXBsZS5jb20iLAogICAgICAgICJteC1ob3N0IjogWyJteDIu
+ZXhhbXBsZS5jb20iLCAibXgxLmV4YW1wbGUuY29tIl0KICAgICAgfSwKICAgICAgInN1bW1hcnki
+OiB7CiAgICAgICAgInRvdGFsLXN1Y2Nlc3NmdWwtc2Vzc2lvbi1jb3VudCI6IDgwMCwKICAgICAg
+ICAidG90YWwtZmFpbHVyZS1zZXNzaW9uLWNvdW50IjogMAogICAgICB9CiAgICB9LAogICAgewog
+ICAgICAicG9saWN5IjogewogICAgICAgICJwb2xpY3ktdHlwZSI6ICJ0bHNhIiwKICAgICAgICAi
+cG9saWN5LXN0cmluZyI6IFsiMyAxIDEgMGM3MmFjNzBiNzQ1YWMxOTk5ODgxMWIxMzFkNjYyYzlh
+YzY5ZGJkYmU3Y2IyM2U1YjUxNGI1NjY2NGM1ZDNkNiJdLAogICAgICAgICJwb2xpY3ktZG9tYWlu
+IjogImV4YW1wbGUubmV0IiwKICAgICAgICAibXgtaG9zdCI6ICJtYWlsLmV4YW1wbGUubmV0Igog
+ICAgICB9LAogICAgICAic3VtbWFyeSI6IHsKICAgICAgICAidG90YWwtc3VjY2Vzc2Z1bC1zZXNz
+aW9uLWNvdW50IjogOTAsCiAgICAgICAgInRvdGFsLWZhaWx1cmUtc2Vzc2lvbi1jb3VudCI6IDEw
+CiAgICAgIH0sCiAgICAgICJmYWlsdXJlLWRldGFpbHMiOiBbCiAgICAgICAgewogICAgICAgICAg
+InJlc3VsdC10eXBlIjogInRsc2EtaW52YWxpZCIsCiAgICAgICAgICAic2VuZGluZy1tdGEtaXAi
+OiAiMjAwMTpkYjg6OjI1IiwKICAgICAgICAgICJyZWNlaXZpbmctbXgtaG9zdG5hbWUiOiAibWFp
+bC5leGFtcGxlLm5ldCIsCiAgICAgICAgICAicmVjZWl2aW5nLWlwIjogIjIwMDE6ZGI4OjA6MDo6
+NTMiLAogICAgICAgICAgImZhaWxlZC1zZXNzaW9uLWNvdW50IjogMTAKICAgICAgICB9CiAgICAg
+IF0KICAgIH0sCiAgICB7CiAgICAgICJwb2xpY3kiOiB7CiAgICAgICAgInBvbGljeS10eXBlIjog
+Im5vLXBvbGljeS1mb3VuZCIsCiAgICAgICAgInBvbGljeS1kb21haW4iOiAiZXhhbXBsZS5vcmci
+CiAgICAgIH0sCiAgICAgICJzdW1tYXJ5IjogewogICAgICAgICJ0b3RhbC1zdWNjZXNzZnVsLXNl
+c3Npb24tY291bnQiOiA0MCwKICAgICAgICAidG90YWwtZmFpbHVyZS1zZXNzaW9uLWNvdW50Ijog
+MAogICAgICB9CiAgICB9CiAgXQp9Cg==
+
+--b0undary-b-0001--
+

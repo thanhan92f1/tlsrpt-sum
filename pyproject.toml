@@ -1,0 +1,82 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tlsrpt-sum"
+dynamic = ["version"]
+description = "Offline summarizer for SMTP TLS Reporting (RFC 8460) aggregate reports"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Nguyen Thanh An" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["tlsrpt", "rfc8460", "smtp", "mta-sts", "dane", "email", "tls", "monitoring", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Communications :: Email",
+  "Topic :: System :: Monitoring",
+  "Topic :: Security",
+  "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7",
+  "pytest-cov>=4",
+  "ruff>=0.6",
+  "mypy>=1.10",
+]
+
+[project.scripts]
+tlsrpt-sum = "tlsrpt_sum.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/thanhan92f1/tlsrpt-sum"
+Issues = "https://github.com/thanhan92f1/tlsrpt-sum/issues"
+Changelog = "https://github.com/thanhan92f1/tlsrpt-sum/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/tlsrpt_sum/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tlsrpt_sum"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "CHANGELOG.md", "LICENSE", "pyproject.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.coverage.run]
+source = ["tlsrpt_sum"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 90
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "."]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "N", "C4", "PT"]
+
+[tool.mypy]
+strict = true
+python_version = "3.10"
+files = ["src", "tests"]
+mypy_path = "src"
