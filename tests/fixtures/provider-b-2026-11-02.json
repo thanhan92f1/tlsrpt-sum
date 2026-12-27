@@ -1,0 +1,54 @@
+{
+  "organization-name": "Relay B",
+  "date-range": {
+    "start-datetime": "2026-11-02T00:00:00.000+00:00",
+    "end-datetime": "2026-11-03T00:00:00.000+00:00"
+  },
+  "contact-info": "mailto:tlsrpt@relay-b.example",
+  "report-id": "b-7f3a9c2e-0001",
+  "policies": [
+    {
+      "policy": {
+        "policy-type": "sts",
+        "policy-string": ["version: STSv1", "mode: enforce", "mx: mx1.example.com", "mx: mx2.example.com", "max_age: 604800"],
+        "policy-domain": "example.com",
+        "mx-host": ["mx2.example.com", "mx1.example.com"]
+      },
+      "summary": {
+        "total-successful-session-count": 800,
+        "total-failure-session-count": 0
+      }
+    },
+    {
+      "policy": {
+        "policy-type": "tlsa",
+        "policy-string": ["3 1 1 0c72ac70b745ac19998811b131d662c9ac69dbdbe7cb23e5b514b56664c5d3d6"],
+        "policy-domain": "example.net",
+        "mx-host": "mail.example.net"
+      },
+      "summary": {
+        "total-successful-session-count": 90,
+        "total-failure-session-count": 10
+      },
+      "failure-details": [
+        {
+          "result-type": "tlsa-invalid",
+          "sending-mta-ip": "2001:db8::25",
+          "receiving-mx-hostname": "mail.example.net",
+          "receiving-ip": "2001:db8:0:0::53",
+          "failed-session-count": 10
+        }
+      ]
+    },
+    {
+      "policy": {
+        "policy-type": "no-policy-found",
+        "policy-domain": "example.org"
+      },
+      "summary": {
+        "total-successful-session-count": 40,
+        "total-failure-session-count": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "organization-name": "Mail Provider A",
+  "date-range": {
+    "start-datetime": "2026-11-01T00:00:00Z",
+    "end-datetime": "2026-11-01T23:59:59Z"
+  },
+  "contact-info": "smtp-tls-reporting@provider-a.example",
+  "report-id": "2026-11-01T00:00:00Z_example.com",
+  "policies": [
+    {
+      "policy": {
+        "policy-type": "sts",
+        "policy-string": [
+          "version: STSv1",
+          "mode: enforce",
+          "mx: mx1.example.com",
+          "mx: mx2.example.com",
+          "max_age: 604800"
+        ],
+        "policy-domain": "example.com",
+        "mx-host": ["mx1.example.com", "mx2.example.com"]
+      },
+      "summary": {
+        "total-successful-session-count": 1200,
+        "total-failure-session-count": 30
+      },
+      "failure-details": [
+        {
+          "result-type": "certificate-expired",
+          "sending-mta-ip": "198.51.100.10",
+          "receiving-mx-hostname": "mx2.example.com.",
+          "receiving-ip": "203.0.113.25",
+          "failed-session-count": 20
+        },
+        {
+          "result-type": "starttls-not-supported",
+          "sending-mta-ip": "198.51.100.11",
+          "receiving-mx-hostname": "mx1.example.com",
+          "receiving-ip": "203.0.113.24",
+          "failed-session-count": 10,
+          "additional-information": "https://provider-a.example/tlsrpt/help",
+          "failure-reason-code": "421 4.7.0 TLS not available"
+        }
+      ]
+    }
+  ]
+}
